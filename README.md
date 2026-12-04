@@ -6,9 +6,9 @@ beside itself. It is the SQLite `archive::sql::Database` of the capability's
 archive through, its SQL `sql::SQLITE` from `xmip-core-library-sql`: `xmip_core_archive_sqlite::at(path)` is
 `SqlArchive<Sqlite>` on that file, and a receipt reads
 `sqlite:///<file>/main/<table>?id=<n>`. A technology of
-[xmip-core-archive](https://github.com/IlleNilsson/xmip-core-archive).
+[xmip-core-archive](https://github.com/xmip-io/xmip-core-archive).
 
 ## Verification
 
 The included workflow is manual-only and calls the versioned shared workflow at
-`IlleNilsson/.github@v1`.
+`xmip-io/.github@v1`.

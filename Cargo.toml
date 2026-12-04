@@ -3,7 +3,7 @@ name = "xmip-core-archive-sqlite"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-archive-sqlite"
+repository = "https://github.com/xmip-io/xmip-core-archive-sqlite"
 description = "SQLite archive target: one file, no server, the archive a single node keeps beside itself — the SQLite dialect of the capability's SqlArchive. A xmip-core-archive technology."
 publish.workspace = true
 
